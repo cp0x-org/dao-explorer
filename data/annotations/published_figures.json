@@ -1,0 +1,24 @@
+{
+  "_source": "README.md, REPORT_R6.md and REVIEW_R6.md of study 06-dao-resource-allocation, version 1.0",
+  "rows_total": 112,
+  "rows_per_dao": { "lido": 14, "aave": 23, "sky": 45, "uniswap": 30 },
+  "class_a_rows": 79,
+  "class_b_rows": 33,
+  "line_item_rows": 21,
+  "class_a_decisions": 58,
+  "class_a_decisions_with_stated_goal": 54,
+  "class_a_decisions_measurable": 14,
+  "class_b_decisions_measurable": 3,
+  "measurable_total": 17,
+  "class_a_decisions_per_dao": { "lido": 11, "aave": 12, "sky": 16, "uniswap": 19 },
+  "primary_12m_signs": { "negative": 10, "positive": 3, "not_yet_observable": 4 },
+  "pattern_readings_total": 20,
+  "pattern_readings_meeting_rule": 2,
+  "usage_decisions_with_observed_12m": 10,
+  "scale": {
+    "lido": { "2024": { "spend_to_rev": 1.07 }, "2025": { "spend_to_rev": 1.19 } },
+    "aave": { "2023": { "spend_to_rev": 0.92 }, "2024": { "spend_to_rev": 0.54 }, "2025": { "spend_to_rev": 0.44 } },
+    "sky": { "2023": { "spend_to_rev": 0.67 }, "2024": { "spend_to_rev": 0.45 }, "2025": { "spend_to_rev": 0.51 } }
+  },
+  "outcomes_cutoff": "2026-10-05"
+}

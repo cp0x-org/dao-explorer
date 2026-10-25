@@ -1,0 +1,239 @@
+{
+  "errors": [],
+  "warnings": [
+    "data/decisions/lido_decisions.csv: manifest hash matches only after CRLF normalisation (content identical, line endings differ)",
+    "data/decisions/sky_decisions.csv: manifest hash matches only after CRLF normalisation (content identical, line endings differ)",
+    "data/decisions/goal_map.csv: manifest hash matches only after CRLF normalisation (content identical, line endings differ)",
+    "LIDO-2023-A1: amount not stated in USD (not_stated)",
+    "LIDO-2025-B1: amount not stated in USD (not_applicable)",
+    "AAVE-2023-B1: amount not stated in USD (not_applicable)",
+    "AAVE-2025-B1: amount not stated in USD (not_applicable)",
+    "AAVE-2025-B2: amount not stated in USD (not_applicable)",
+    "AAVE-2025-B3: amount not stated in USD (not_applicable)",
+    "SKY-2023-B1: amount not stated in USD (not_applicable)",
+    "SKY-2023-B2: amount not stated in USD (not_applicable)",
+    "SKY-2023-B3: amount not stated in USD (not_applicable)",
+    "SKY-2024-A3: amount not stated in USD (not_stated)",
+    "SKY-2024-B1: amount not stated in USD (not_applicable)",
+    "SKY-2024-B2: amount not stated in USD (not_applicable)",
+    "SKY-2024-B3: amount not stated in USD (not_applicable)",
+    "SKY-2024-B4: amount not stated in USD (not_applicable)",
+    "SKY-2024-B5: amount not stated in USD (not_applicable)",
+    "SKY-2024-B6: amount not stated in USD (not_applicable)",
+    "SKY-2024-B7: amount not stated in USD (not_applicable)",
+    "SKY-2024-B8: amount not stated in USD (not_applicable)",
+    "SKY-2024-B9: amount not stated in USD (not_applicable)",
+    "SKY-2025-B1: amount not stated in USD (not_applicable)",
+    "SKY-2025-B2: amount not stated in USD (not_applicable)",
+    "SKY-2025-B3: amount not stated in USD (not_applicable)",
+    "SKY-2025-B4: amount not stated in USD (not_applicable)",
+    "SKY-2025-B5: amount not stated in USD (not_applicable)",
+    "SKY-2025-B6: amount not stated in USD (not_applicable)",
+    "SKY-2025-B7: amount not stated in USD (not_applicable)",
+    "SKY-2025-B8: amount not stated in USD (not_applicable)",
+    "SKY-2025-B9: amount not stated in USD (not_applicable)",
+    "SKY-2025-B10: amount not stated in USD (not_stated)",
+    "SKY-2025-B11: amount not stated in USD (not_applicable)",
+    "SKY-2025-B12: amount not stated in USD (not_applicable)",
+    "SKY-2025-B13: amount not stated in USD (not_stated)",
+    "SKY-2025-B14: amount not stated in USD (described)",
+    "UNI-2024-A3: amount not stated in USD (not_stated)",
+    "UNI-2025-A5: amount not stated in USD (not_stated)",
+    "UNI-2025-B1: amount not stated in USD (not_applicable)",
+    "UNI-2025-B2: amount not stated in USD (not_stated)"
+  ],
+  "reconciliation": [
+    {
+      "check": "rows total",
+      "expected": 112,
+      "actual": 112,
+      "ok": true
+    },
+    {
+      "check": "rows lido",
+      "expected": 14,
+      "actual": 14,
+      "ok": true
+    },
+    {
+      "check": "rows aave",
+      "expected": 23,
+      "actual": 23,
+      "ok": true
+    },
+    {
+      "check": "rows sky",
+      "expected": 45,
+      "actual": 45,
+      "ok": true
+    },
+    {
+      "check": "rows uniswap",
+      "expected": 30,
+      "actual": 30,
+      "ok": true
+    },
+    {
+      "check": "class A rows",
+      "expected": 79,
+      "actual": 79,
+      "ok": true
+    },
+    {
+      "check": "class B rows",
+      "expected": 33,
+      "actual": 33,
+      "ok": true
+    },
+    {
+      "check": "line-item rows",
+      "expected": 21,
+      "actual": 21,
+      "ok": true
+    },
+    {
+      "check": "class A decisions",
+      "expected": 58,
+      "actual": 58,
+      "ok": true
+    },
+    {
+      "check": "class A decisions with stated goal",
+      "expected": 54,
+      "actual": 54,
+      "ok": true
+    },
+    {
+      "check": "class A decisions measurable",
+      "expected": 14,
+      "actual": 14,
+      "ok": true
+    },
+    {
+      "check": "measurable total",
+      "expected": 17,
+      "actual": 17,
+      "ok": true
+    },
+    {
+      "check": "class B decisions measurable",
+      "expected": 3,
+      "actual": 3,
+      "ok": true
+    },
+    {
+      "check": "class A decisions lido",
+      "expected": 11,
+      "actual": 11,
+      "ok": true
+    },
+    {
+      "check": "class A decisions aave",
+      "expected": 12,
+      "actual": 12,
+      "ok": true
+    },
+    {
+      "check": "class A decisions sky",
+      "expected": 16,
+      "actual": 16,
+      "ok": true
+    },
+    {
+      "check": "class A decisions uniswap",
+      "expected": 19,
+      "actual": 19,
+      "ok": true
+    },
+    {
+      "check": "primary 12m negative",
+      "expected": 10,
+      "actual": 10,
+      "ok": true
+    },
+    {
+      "check": "primary 12m positive",
+      "expected": 3,
+      "actual": 3,
+      "ok": true
+    },
+    {
+      "check": "primary 12m not yet observable",
+      "expected": 4,
+      "actual": 4,
+      "ok": true
+    },
+    {
+      "check": "pattern readings",
+      "expected": 20,
+      "actual": 20,
+      "ok": true
+    },
+    {
+      "check": "pattern readings meeting rule",
+      "expected": 2,
+      "actual": 2,
+      "ok": true
+    },
+    {
+      "check": "usage decisions with observed 12m",
+      "expected": 10,
+      "actual": 10,
+      "ok": true
+    },
+    {
+      "check": "outcomes cutoff",
+      "expected": "2026-10-05",
+      "actual": "2026-10-05",
+      "ok": true
+    },
+    {
+      "check": "spend/revenue lido 2024",
+      "expected": 1.07,
+      "actual": 1.07,
+      "ok": true
+    },
+    {
+      "check": "spend/revenue lido 2025",
+      "expected": 1.19,
+      "actual": 1.19,
+      "ok": true
+    },
+    {
+      "check": "spend/revenue aave 2023",
+      "expected": 0.92,
+      "actual": 0.92,
+      "ok": true
+    },
+    {
+      "check": "spend/revenue aave 2024",
+      "expected": 0.54,
+      "actual": 0.54,
+      "ok": true
+    },
+    {
+      "check": "spend/revenue aave 2025",
+      "expected": 0.44,
+      "actual": 0.44,
+      "ok": true
+    },
+    {
+      "check": "spend/revenue sky 2023",
+      "expected": 0.67,
+      "actual": 0.67,
+      "ok": true
+    },
+    {
+      "check": "spend/revenue sky 2024",
+      "expected": 0.45,
+      "actual": 0.45,
+      "ok": true
+    },
+    {
+      "check": "spend/revenue sky 2025",
+      "expected": 0.51,
+      "actual": 0.51,
+      "ok": true
+    }
+  ]
+}

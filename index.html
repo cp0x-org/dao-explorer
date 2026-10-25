@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <title>DAO Accountability Explorer</title>
+        <link rel="icon" href="/favicon.png" />
+        <!-- Meta Tags-->
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="theme-color" content="#2296f3" />
+        <meta name="title" content="DAO Accountability Explorer" />
+        <meta
+            name="description"
+            content="Where did DAO resources go, what was promised, and what can we verify? Interactive explorer of CP0x Research 6: Lido, Aave, Sky and Uniswap, 2023-2025."
+        />
+        <meta
+            name="keywords"
+            content="DAO, governance, accountability, Lido, Aave, Sky, Uniswap, cp0x research"
+        />
+        <meta name="author" content="cp0x" />
+        <!-- Google Analytics -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-G824LXXGBP"></script>
+        <script>
+            if (window.location.hostname !== 'localhost' && window.location.hostname !== '127.0.0.1') {
+                window.dataLayer = window.dataLayer || [];
+                window.gtag = function gtag() { dataLayer.push(arguments); };
+                gtag('js', new Date());
+                // SPA: pageviews are sent from React Router (src/utils/analytics.ts)
+                gtag('config', 'G-G824LXXGBP', { send_page_view: false });
+            }
+        </script>
+    </head>
+    <body>
+        <noscript>You need to enable JavaScript to run this app.</noscript>
+        <div id="root"></div>
+        <!--
+          This HTML file is a template.
+          If you open it directly in the browser, you will see an empty page.
+
+          You can add webfonts, meta tags, or analytics to this file.
+          The build step will place the bundled scripts into the <body> tag.
+
+          To begin the development, run `npm start` or `yarn start`.
+          To create a production bundle, use `npm run build` or `yarn build`.
+        -->
+        <script type="module" src="/src/index.tsx"></script>
+    </body>
+</html>

@@ -1,0 +1,31 @@
+# Local Docker test for the DAO Accountability Explorer.
+#
+#   docker compose up --build            # build the static bundle and serve it on http://localhost:8080
+#   docker compose --profile test run --rm checks   # typecheck + lint + tests inside the builder image
+#   docker compose down
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: cp0x/pi-dao-interface:0.1.0
+    container_name: pi-dao-interface
+    ports:
+      - '8080:4173'
+    restart: unless-stopped
+    healthcheck:
+      test: ['CMD', 'wget', '-q', '--spider', 'http://127.0.0.1:4173/overview']
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 5s
+
+  # One-off quality gates run in the builder stage (node_modules + sources, no server).
+  checks:
+    profiles: ['test']
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: builder
+    image: dao-accountability-explorer:builder
+    command: sh -c "pnpm typecheck && pnpm lint && pnpm test"

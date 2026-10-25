@@ -1,0 +1,11 @@
+[
+  { "ids": ["UNI-2024-A1", "UNI-2024-A2"], "reason": "Uniswap Revitalization and Growth Program waves (one programme)", "citation": "REVIEW_R6 §3" },
+  { "ids": ["AAVE-2024-A2", "AAVE-2024-A3", "AAVE-2025-A1"], "reason": "Merit programme rounds (overlapping measurement windows)", "citation": "REVIEW_R6 §3" },
+  { "ids": ["UNI-2025-A1", "UNI-2025-A2"], "reason": "Same execution date 2025-03-21 (identical windows)", "citation": "REVIEW_R6 §3" },
+  { "ids": ["LIDO-2024-A2", "LIDO-2024-A4", "LIDO-2025-A2", "LIDO-2025-A5"], "reason": "Liquidity Observation Lab grant renewals (one programme)", "citation": "REVIEW_R6 §2" },
+  { "ids": ["LIDO-2025-A3", "LIDO-2025-A4", "LIDO-2025-A5"], "reason": "Approved in the same vote 2025-03-24", "citation": "lido_decisions.csv" },
+  { "ids": ["AAVE-2023-B1", "AAVE-2025-B2"], "reason": "GHO borrow discount introduced and removed", "citation": "aave_decisions.csv" },
+  { "ids": ["AAVE-2025-B1", "AAVE-2025-B3"], "reason": "Buyback programme and its permanent continuation", "citation": "aave_decisions.csv" },
+  { "ids": ["UNI-2025-B1", "UNI-2025-B2", "UNI-2025-A5"], "reason": "UNIfication package (same vote)", "citation": "uniswap_decisions.csv" },
+  { "ids": ["SKY-2023-A2", "SKY-2023-A3", "SKY-2024-A1", "SKY-2024-A2", "SKY-2025-A1"], "reason": "Launch Project budget and its increases", "citation": "sky_decisions.csv" }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "lido",
+    "name": "Lido",
+    "token": "LDO",
+    "category": "Liquid Staking (ETH)",
+    "governanceModel": "Working groups and committees funded by the DAO in half-year and quarterly tranches; since 2025 through two BORG foundations (Lido Labs, Lido Ecosystem).",
+    "allocationSummary": "Main change in 2023–2025 was the cut in incentives from $101M in 2022 to a $14M ceiling in 2023 and about $9M in 2025. Spending held near $50–55M in 2024–2025, 1.07 and 1.19 times DAO revenue (0.88 and 1.04 excluding the LDO-paid Token Reward Plan).",
+    "links": [
+      { "label": "Research forum", "url": "https://research.lido.fi" },
+      { "label": "Snapshot", "url": "https://snapshot.org/#/lido-snapshot.eth" },
+      { "label": "DefiLlama", "url": "https://defillama.com/protocol/lido" }
+    ]
+  },
+  {
+    "id": "aave",
+    "name": "Aave",
+    "token": "AAVE",
+    "category": "Lending",
+    "governanceModel": "Service providers under contract (BGD, Chaos, Certora, ACI, TokenLogic and others) plus incentive programmes, funded through governance AIPs.",
+    "allocationSummary": "Spending fell almost fivefold in 2023 against 2022 (different reporters; 2022 includes a one-off $16.3M V3 retroactive payment), then grew with revenue but more slowly: 0.92, 0.54 and 0.44 of revenue in 2023, 2024 and 2025. Four class B decisions: the GHO discount for stkAAVE holders and its removal, and two buyback programmes.",
+    "links": [
+      { "label": "Governance forum", "url": "https://governance.aave.com" },
+      { "label": "Snapshot", "url": "https://snapshot.org/#/aave.eth" },
+      { "label": "DefiLlama", "url": "https://defillama.com/protocol/aave" }
+    ]
+  },
+  {
+    "id": "sky",
+    "name": "Sky (formerly MakerDAO)",
+    "token": "SKY (MKR until 2024)",
+    "category": "CDP",
+    "governanceModel": "An operating structure funded by the DAO itself: in 2023 moved from core units to external actors (Endgame), then the Launch Project, agents with their own genesis capital and the Sky Frontier Foundation.",
+    "allocationSummary": "45 of the 112 rows, 26 of them class B changes to Smart Burn Engine parameters (buyback pace and the split between buybacks and staker rewards). Incentives rose from zero in 2023 to $48M in 2025. Spending about half of revenue.",
+    "links": [
+      { "label": "Governance forum", "url": "https://forum.sky.money" },
+      { "label": "Governance polls", "url": "https://vote.sky.money" },
+      { "label": "DefiLlama", "url": "https://defillama.com/protocol/sky" }
+    ]
+  },
+  {
+    "id": "uniswap",
+    "name": "Uniswap",
+    "token": "UNI",
+    "category": "DEX",
+    "governanceModel": "Separation of DAO and foundation: the DAO funds the Uniswap Foundation in tranches, distributes incentives on new chains through the UAC committee, and in 2025 approved UNIfication (protocol fees with UNI burn and a Uniswap Labs budget from 2026).",
+    "allocationSummary": "The DAO itself spends little. Foundation spending grew from $7M in 2023 to $21M in 2025; DAO-level 2025 spending is not published and Uniswap Labs spending is unknown. DAO revenue was almost nil until the fee switch at the end of December 2025.",
+    "links": [
+      { "label": "Governance forum", "url": "https://gov.uniswap.org" },
+      { "label": "Snapshot", "url": "https://snapshot.org/#/uniswapgovernance.eth" },
+      { "label": "DefiLlama", "url": "https://defillama.com/protocol/uniswap" }
+    ]
+  }
+]

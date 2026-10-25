@@ -1,0 +1,20 @@
+[
+  { "id": "SKY-2024-A6", "citation": "REVIEW_R6 §2", "text": "Reviewer reading: usage_market rather than no_metric (USDS adoption by integrators). Reclassifying it alone makes the incentives subset 4 negative of 6 (67%), which would meet the pattern rule per decision. The frozen goal map is unchanged." },
+  { "id": "AAVE-2025-A2", "citation": "REVIEW_R6 §2", "text": "Reviewer: usage_market is arguable (\"accelerate adoption and increase market presence\"); the named metric (GHO supply) is not in the data, so no_metric is also defensible." },
+  { "id": "SKY-2023-A3", "citation": "REVIEW_R6 §2", "text": "Reviewer: \"take advantage of all growth opportunities\" is generic and could be no_metric; the same mapper put SKY-2024-A1 under no_metric." },
+  { "id": "AAVE-2025-A3", "citation": "REVIEW_R6 §2", "text": "Reviewer: \"Road to 80%\" is a market-share north star, so usage_market is arguable; no observable window before 2026-10-31 either way." },
+  { "id": "LIDO-2024-A2", "citation": "REVIEW_R6 §2", "text": "Same Liquidity Observation Lab programme as LIDO-2025-A5, which is mapped to usage_market because only the 2025 request names the stETH-share KPI. If mapped alike, this row would add a 12m share change of −0.268." },
+  { "id": "LIDO-2024-A4", "citation": "REVIEW_R6 §2", "text": "Same Liquidity Observation Lab programme as LIDO-2025-A5; if mapped alike, this row would add a 12m share change of −0.228." },
+  { "id": "LIDO-2025-A2", "citation": "REVIEW_R6 §2", "text": "Same Liquidity Observation Lab programme as LIDO-2025-A5; if mapped alike, this row would add a 12m share change of −0.022." },
+  { "id": "AAVE-2025-B3", "citation": "REVIEW_R6 §2", "text": "The method says price effects of class B decisions already covered by studies 1–2 are not re-evaluated; the token_vs_eth reading here is descriptive and not yet observable." },
+  { "id": "AAVE-2024-A3", "citation": "REVIEW_R6 §2, §7", "text": "The stated goal is DAO revenue; the primary metric under D4 is take rate. Revenue over 12 months was +0.370 log (+45%) while take rate fell −0.094 (−9%). Both are shown." },
+  { "id": "AAVE-2025-A1", "citation": "REVIEW_R6 §2, §7", "text": "Inherits the Merit goal (DAO revenue). Revenue over 12 months was −0.129 log (−12%) and take rate −0.137 (−13%)." },
+  { "id": "LIDO-2025-A4", "citation": "REVIEW_R6 §3", "text": "The sign rule has no dead zone: −0.0008 (−0.1%) counts as a negative sign." },
+  { "id": "UNI-2024-A1", "citation": "REVIEW_R6 §4", "text": "Over this window Solana DEXs went from 13% to 53% of the DefiLlama DEX category, partly because adapters (Orca from 2024-11, Meteora DLMM from 2025-01) were added without history. Fixed-coverage share change is −0.334 against −0.717." },
+  { "id": "UNI-2024-A2", "citation": "REVIEW_R6 §4", "text": "DefiLlama DEX adapter additions during the window inflate the fall in category share; fixed coverage gives −0.273 against −0.842." },
+  { "id": "UNI-2024-A5", "citation": "REVIEW_R6 §4", "text": "Sign flips under fixed category coverage (+0.386 against −0.280)." },
+  { "id": "SKY-2024-A3", "citation": "REVIEW_R6 §4", "text": "Sign flips under fixed category coverage (+0.075 against −0.042). Sky's CDP share starts at 85–88%, so small moves dominate." },
+  { "id": "SKY-2025-A3", "citation": "REVIEW_R6 §1", "text": "Moved essentially the whole Pause Proxy treasury to the Sky Frontier Foundation (valued at $202.8M in Capital Transparency against the $50M used as the amount); as much a class C reallocation as a budget." },
+  { "id": "LIDO-2023-A1", "citation": "CHANGES_R6 D1", "text": "Included provisionally: LDO-denominated with no USD in the source; reported accrual cost of $16.1M in 2024–2025 exceeds the threshold." },
+  { "id": "UNI-2023-A1", "citation": "REVIEW_R6 §1", "text": "The 2023 denominator is a budget proxy ($25.46M), 3.6 times the actual ($7.11M); under the actual, more 2023 decisions would have been selected." }
+]
